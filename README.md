@@ -7,8 +7,19 @@
 <h1 align="center">ОкноФокуса</h1>
 
 <p align="center">
-  <strong>Одна задача перед глазами. Остальные под рукой.</strong><br>
-  Планировщик для Android 7.0 и новее. Бесплатно, без рекламы и регистрации.
+  <strong>Одна задача перед глазами. Остальные под рукой.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/KotLut/OknoFokusa/releases/latest"><img src="https://img.shields.io/github/v/release/KotLut/OknoFokusa?style=flat&amp;label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&amp;color=976BD7" alt="Последняя версия"></a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-328555?logo=android&amp;logoColor=white" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/%D0%9E%D1%84%D0%BB%D0%B0%D0%B9%D0%BD-416CA5" alt="Офлайн">
+  <img src="https://img.shields.io/badge/%D0%91%D0%B5%D0%B7%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%8B-A2476B" alt="Без рекламы">
+  <a href="README.en.md"><img src="https://img.shields.io/badge/RU-EN-69518B" alt="RU / EN"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/KotLut/OknoFokusa/releases/latest/download/OknoFokusa.apk"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20APK-277346?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Скачать APK"></a>
 </p>
 
 <p align="center">
@@ -94,3 +105,4 @@
 ---
 
 <p align="center">© KotLut, 2026</p>
+

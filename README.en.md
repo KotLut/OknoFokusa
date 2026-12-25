@@ -7,8 +7,19 @@
 <h1 align="center">ОкноФокуса · OknoFokusa</h1>
 
 <p align="center">
-  <strong>One task in focus. The rest within reach.</strong><br>
-  An offline planner for Android 7.0 and up. Free, with no ads or sign-up.
+  <strong>One task in focus. The rest within reach.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/KotLut/OknoFokusa/releases/latest"><img src="https://img.shields.io/github/v/release/KotLut/OknoFokusa?style=flat&amp;label=Release&amp;color=976BD7" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-328555?logo=android&amp;logoColor=white" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/Offline-416CA5" alt="Offline">
+  <img src="https://img.shields.io/badge/Ad%20free-A2476B" alt="Ad free">
+  <a href="README.md"><img src="https://img.shields.io/badge/RU-EN-69518B" alt="RU / EN"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/KotLut/OknoFokusa/releases/latest/download/OknoFokusa.apk"><img src="https://img.shields.io/badge/Download%20APK-277346?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download APK"></a>
 </p>
 
 <p align="center">
@@ -94,3 +105,4 @@ No. There are no task notifications, timers or streaks to keep up with.
 ---
 
 <p align="center">© KotLut, 2026</p>
+
