@@ -2,7 +2,7 @@
   <strong>Русский</strong> · <a href="README.en.md">English</a>
 </p>
 
-<p align="center"><img src="assets/icon.png" width="92" alt="ОкноФокуса"></p>
+<p align="center"><img src="assets/icon.png" width="100" alt="ОкноФокуса"></p>
 
 <h1 align="center">ОкноФокуса</h1>
 
